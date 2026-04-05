@@ -10,56 +10,12 @@ It fetches live data from the market `render` endpoint, filters listings by:
 
 It also writes pattern metadata to CSV when you provide known pattern groups for a weapon.
 
-## Public repo notes
-
-This repository is set up for public GitHub use:
-
-- no cookies are stored in code
-- market presets live in JSON files
-- local response dumps and CSV outputs are ignored by `.gitignore`
-
-Do not commit your Steam cookies.
-
 ## Files
 
 - `steam_market_scanner.py`: generic scanner
 - `presets/example_weapon.json`: template for any weapon
 - `presets/solitude_golden.json`: working example preset
-- `examples/results/solitude_sample_output.csv`: example CSV output for GitHub
-
-## Repository structure
-
-```text
-.
-|-- .gitignore
-|-- README.md
-|-- steam_market_scanner.py
-|-- presets/
-|   |-- example_weapon.json
-|   `-- solitude_golden.json
-|-- examples/
-|   `-- results/
-|       `-- solitude_sample_output.csv
-```
-
-## What to commit
-
-Commit:
-
-- `steam_market_scanner.py`
-- `presets/example_weapon.json`
-- any public weapon presets you want to share
-- `examples/results/solitude_sample_output.csv`
-- `README.md`
-- `.gitignore`
-
-Do not commit:
-
-- `legacy/`
-- `curl.txt`
-- `curl response.txt`
-- local result CSV files in the repo root
-- cookies or any Steam session data
+- `examples/results/solitude_sample_output.csv`: example CSV output
 
 ## Quick start
 
