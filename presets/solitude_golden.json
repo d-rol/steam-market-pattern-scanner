@@ -1,0 +1,36 @@
+{
+  "listing_url": "https://steamcommunity.com/market/listings/730/M4A1-S%20%7C%20Solitude%20%28Field-Tested%29/render/",
+  "asset_app_id": "730",
+  "context_id": "2",
+  "query": "",
+  "country": "RU",
+  "language": "russian",
+  "currency": 5,
+  "page_size": 10,
+  "min_float": 0.001,
+  "max_float": 0.25,
+  "delay_min": 5.0,
+  "delay_max": 15.0,
+  "retry_backoff": 60.0,
+  "max_retries": 5,
+  "output": "steam_market_matches_golden.csv",
+  "delimiter": ";",
+  "allowed_ints": [12, 95, 112, 154, 180, 220, 304, 379, 533, 650, 652, 669, 731, 743, 863, 871],
+  "pattern_groups": [
+    {
+      "pattern_name": "Golden Mountains & Red Sun",
+      "pattern_tier": "",
+      "ints": [304, 533]
+    },
+    {
+      "pattern_name": "Golden Mountains",
+      "pattern_tier": "",
+      "ints": [12, 112, 154, 220, 871]
+    },
+    {
+      "pattern_name": "White Clouds & Red Sun (Golden Mountains)",
+      "pattern_tier": "",
+      "ints": [95, 180, 379, 650, 652, 669, 731, 743, 863]
+    }
+  ]
+}

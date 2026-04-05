@@ -1,0 +1,32 @@
+{
+  "listing_url": "https://steamcommunity.com/market/listings/730/AK-47%20%7C%20Example%20Weapon%20%28Field-Tested%29/render/",
+  "asset_app_id": "730",
+  "context_id": "2",
+  "query": "",
+  "country": "US",
+  "language": "english",
+  "currency": 1,
+  "page_size": 10,
+  "min_float": 0.15,
+  "max_float": 0.21,
+  "max_price": 50.0,
+  "delay_min": 5.0,
+  "delay_max": 15.0,
+  "retry_backoff": 60.0,
+  "max_retries": 5,
+  "output": "steam_market_matches.csv",
+  "delimiter": ";",
+  "allowed_ints": [101, 202, 303],
+  "pattern_groups": [
+    {
+      "pattern_name": "Example Pattern",
+      "pattern_tier": "Tier 1",
+      "ints": [101, 202]
+    },
+    {
+      "pattern_name": "Example Pattern",
+      "pattern_tier": "Tier 2",
+      "ints": [303]
+    }
+  ]
+}

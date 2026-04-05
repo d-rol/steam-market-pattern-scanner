@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.csv
+!examples/results/*.csv
+legacy/
+curl.txt
+curl response.txt
+*.log
+.env
+.env.*
+*.session
